@@ -2,7 +2,7 @@ Jirapi Laravel package provides an easy way to deal with JIRA API services. Work
 
 ### Table of contents
 
-1. Installation
+1. [Installation](https://github.com/silwerclaw/jirapi/wiki/Installation)
 2. Configuration
 3. Authentication
 4. Basic Usage
